@@ -12,4 +12,13 @@ export const PARAMETERS = {
       METER: { code: 'MEASURE_UNIT_METER', description: 'Meter' },
     },
   },
+  KARDEX_MOVEMENT_TYPE: {
+    code: 'KARDEX_MOVEMENT_TYPE',
+    description: 'Kardex Movement Types',
+    children: {
+      PURCHASE: { code: 'KARDEX_MOVEMENT_TYPE_PURCHASE', description: 'Purchase (stock in)' },
+      SALE:     { code: 'KARDEX_MOVEMENT_TYPE_SALE',     description: 'Sale (stock out)' },
+      TRANSFER: { code: 'KARDEX_MOVEMENT_TYPE_TRANSFER', description: 'Transfer between warehouses' },
+    },
+  },
 } as const

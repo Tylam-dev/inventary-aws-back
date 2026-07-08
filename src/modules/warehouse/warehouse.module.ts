@@ -16,5 +16,6 @@ import { PrismaWarehouseRepository } from './infrastructure/repositories/prisma-
     FindWarehouseByIdUseCase,
     FindAllWarehousesUseCase,
   ],
+  exports: [WAREHOUSE_REPOSITORY],
 })
 export class WarehouseModule {}
